@@ -2,26 +2,30 @@
 
 Basket은 자주 쓰는 메뉴 막대 앱을 한곳에 모아 상단 공간을 정리하는 macOS 앱입니다. 바구니 아이콘을 클릭하거나 **⌥⌘B**를 누르면 앱 목록과 알림 배지를 함께 볼 수 있습니다.
 
-[다운로드](#다운로드) · [화면 미리보기](#화면-미리보기) · [처음 설정하기](#처음-설정하기) · [문제 해결](#문제-해결)
+[다운로드](#다운로드) · [언어 선택 / Language](#language) · [화면 미리보기](#화면-미리보기) · [처음 설정하기](#처음-설정하기) · [문제 해결](#문제-해결)
 
 ## 다운로드
 
-**Basket 0.7.6 (빌드 46)** · macOS 13 이상 · Apple Silicon 및 Intel용 유니버설 빌드
+**Basket 0.7.7 (빌드 47)** · macOS 13 이상 · Apple Silicon 및 Intel용 유니버설 빌드
 
 | 파일 | 용도 | SHA-256 |
 | --- | --- | --- |
-| [DMG](https://github.com/jiwoo-0929/Basket/releases/download/basket-v0.7.6/Basket-0.7.6-macOS-universal.dmg) | 설치 이미지를 열어서 설치 | [DMG 체크섬](https://github.com/jiwoo-0929/Basket/releases/download/basket-v0.7.6/Basket-0.7.6-macOS-universal.dmg.sha256) |
-| [ZIP](https://github.com/jiwoo-0929/Basket/releases/download/basket-v0.7.6/Basket-0.7.6-macOS-universal.zip) | 압축을 푼 뒤 설치 | [ZIP 체크섬](https://github.com/jiwoo-0929/Basket/releases/download/basket-v0.7.6/Basket-0.7.6-macOS-universal.zip.sha256) |
+| [DMG](https://github.com/jiwoo-0929/Basket/releases/download/basket-v0.7.7/Basket-0.7.7-macOS-universal.dmg) | 설치 이미지를 열어서 설치 | [DMG 체크섬](https://github.com/jiwoo-0929/Basket/releases/download/basket-v0.7.7/Basket-0.7.7-macOS-universal.dmg.sha256) |
+| [ZIP](https://github.com/jiwoo-0929/Basket/releases/download/basket-v0.7.7/Basket-0.7.7-macOS-universal.zip) | 압축을 푼 뒤 설치 | [ZIP 체크섬](https://github.com/jiwoo-0929/Basket/releases/download/basket-v0.7.7/Basket-0.7.7-macOS-universal.zip.sha256) |
 
-두 파일은 같은 앱 빌드를 담고 있습니다. [0.7.6 릴리스 노트](https://github.com/jiwoo-0929/Basket/releases/tag/basket-v0.7.6)
+두 파일은 같은 앱 빌드를 담고 있습니다. [0.7.7 릴리스 노트](https://github.com/jiwoo-0929/Basket/releases/tag/basket-v0.7.7)
 
-## 0.7.6에서 달라진 점
+<a id="language"></a>
 
-macOS 27 이상에서 메뉴 막대 설정을 확인하는 방식을 개선했습니다.
+## 0.7.7에서 달라진 점 · Language
 
-- **늦게 뜨는 설정 목록** — 선택한 앱의 스위치가 나타날 때까지 잠시 기다립니다. 같은 이름의 항목이 여러 개면 임의로 바꾸지 않습니다.
-- **잠금 해제 후 재검사** — Mac이 잠겨 있으면 검사를 미루고 잠금을 해제한 뒤 다시 확인합니다.
-- **앱별 안내** — 확인이 필요한 앱 이름과 작업을 숨김·배지 교체·복원으로 구분해 표시합니다. **다시 확인**을 누르면 해당 항목만 검사하고, 확인된 앱의 경고는 자동으로 지웁니다.
+**한국어와 English** 중 원하는 언어를 선택할 수 있습니다. 기존 사용자는 한국어로 시작합니다. 변경한 언어는 즉시 적용되며 다음 실행에도 유지됩니다. 앱 선택, 순서, 배지 스타일은 그대로 유지됩니다.
+
+- 메뉴 막대의 Basket 아이콘을 **우클릭 → 언어 · Language → 한국어 또는 English**
+- **Basket 설정 → 일반 → 앱 언어**에서 선택
+- 처음 실행할 때는 권한 안내 화면에서 바로 선택
+
+**To switch to English**, right-click the Basket icon in the menu bar and select **언어 · Language → English**. You can also choose English on the initial permissions screen or in **Basket Settings → General → App language**. Basket remembers your choice and leaves your macOS language unchanged.
 
 ## 주요 기능
 
@@ -56,8 +60,8 @@ Apple Development 인증서로 서명한 미공증 배포판입니다. 다운로
 설치 파일과 대응하는 체크섬 파일을 같은 폴더에 둡니다. 터미널에서 해당 폴더를 연 뒤 다운로드한 형식의 명령을 실행합니다. 일치하면 파일 이름 옆에 **OK**가 표시됩니다.
 
 ```bash
-shasum -a 256 -c Basket-0.7.6-macOS-universal.dmg.sha256
-shasum -a 256 -c Basket-0.7.6-macOS-universal.zip.sha256
+shasum -a 256 -c Basket-0.7.7-macOS-universal.dmg.sha256
+shasum -a 256 -c Basket-0.7.7-macOS-universal.zip.sha256
 ```
 
 ## 처음 설정하기
@@ -97,8 +101,8 @@ macOS 26 이하에서는 기본 10초 후 다시 접힙니다. **Basket 설정 �
 | **macOS 26에서 새 아이콘이 사라진 뒤에도 계속 펼쳐짐** | 0.7.2에서 확인된 증상입니다. **계속 펼쳐 두기**로 원래 아이콘을 사용하고, 메뉴 막대가 안정된 뒤 접기 동작을 다시 시도합니다. |
 | **노치 주변이나 다른 화면에서 보이는 아이콘이 다름** | macOS 26 이하에서는 **Basket 설정 → 메뉴 막대**의 노치 보조줄 옵션을 확인합니다. macOS 27에서는 개별 메뉴 막대 창을 읽을 수 있는 범위가 줄어 보조줄과 원본 이미지 표시에 제한이 있습니다. |
 
-## 0.7.6 검증 범위
+## 0.7.7 검증 범위
 
-자동 검사 374개가 통과했습니다. Apple Silicon Mac의 macOS 27.2.1에서 화면이 잠긴 동안 설정 검사를 보류하는 동작을 확인했습니다. 잠금 해제 후 자동 재개는 모의 검사로 확인했습니다.
+자동 검사 388개가 통과했습니다. 별도 테스트 환경에서 한국어와 영어를 전환해 설정 창과 앱 모음의 표시를 확인했습니다. 앱을 다시 실행해도 언어 선택이 유지되는지 별도 프로세스에서 검사했습니다.
 
-DMG와 ZIP에 들어 있는 앱의 실행 파일과 버전이 일치하며 코드 서명과 SHA-256 체크섬을 확인했습니다. Intel Mac과 macOS 26 이하에서는 이 버전을 직접 실행해 검증하지 않았습니다. [릴리스 노트](https://github.com/jiwoo-0929/Basket/releases/tag/basket-v0.7.6)
+DMG와 ZIP에 들어 있는 앱의 실행 파일과 버전이 일치하며 코드 서명과 SHA-256 체크섬을 확인했습니다. Intel Mac과 macOS 26 이하에서는 이 버전을 직접 실행해 검증하지 않았습니다. [릴리스 노트](https://github.com/jiwoo-0929/Basket/releases/tag/basket-v0.7.7)
