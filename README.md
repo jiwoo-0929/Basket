@@ -6,18 +6,22 @@ Basket은 자주 쓰는 메뉴 막대 앱을 한곳에 모아 상단 공간을 �
 
 ## 다운로드
 
-**Basket 0.7.7 (빌드 47)** · macOS 13 이상 · Apple Silicon 및 Intel용 유니버설 빌드
+**Basket 0.7.8 (빌드 48)** · macOS 13 이상 · Apple Silicon 및 Intel용 유니버설 빌드
 
 | 파일 | 용도 | SHA-256 |
 | --- | --- | --- |
-| [DMG](https://github.com/jiwoo-0929/Basket/releases/download/basket-v0.7.7/Basket-0.7.7-macOS-universal.dmg) | 설치 이미지를 열어서 설치 | [DMG 체크섬](https://github.com/jiwoo-0929/Basket/releases/download/basket-v0.7.7/Basket-0.7.7-macOS-universal.dmg.sha256) |
-| [ZIP](https://github.com/jiwoo-0929/Basket/releases/download/basket-v0.7.7/Basket-0.7.7-macOS-universal.zip) | 압축을 푼 뒤 설치 | [ZIP 체크섬](https://github.com/jiwoo-0929/Basket/releases/download/basket-v0.7.7/Basket-0.7.7-macOS-universal.zip.sha256) |
+| [DMG](https://github.com/jiwoo-0929/Basket/releases/download/basket-v0.7.8/Basket-0.7.8-macOS-universal.dmg) | 설치 이미지를 열어서 설치 | [DMG 체크섬](https://github.com/jiwoo-0929/Basket/releases/download/basket-v0.7.8/Basket-0.7.8-macOS-universal.dmg.sha256) |
+| [ZIP](https://github.com/jiwoo-0929/Basket/releases/download/basket-v0.7.8/Basket-0.7.8-macOS-universal.zip) | 압축을 푼 뒤 설치 | [ZIP 체크섬](https://github.com/jiwoo-0929/Basket/releases/download/basket-v0.7.8/Basket-0.7.8-macOS-universal.zip.sha256) |
 
-두 파일은 같은 앱 빌드를 담고 있습니다. [0.7.7 릴리스 노트](https://github.com/jiwoo-0929/Basket/releases/tag/basket-v0.7.7)
+두 파일은 같은 앱 빌드를 담고 있습니다. [0.7.8 릴리스 노트](https://github.com/jiwoo-0929/Basket/releases/tag/basket-v0.7.8)
+
+## 0.7.8에서 달라진 점
+
+macOS 27 이상에서 처음 정렬할 때 시스템 설정 목록이 바뀌어도, Basket은 확인이 끝난 앱을 그대로 두고 **미확인 항목만 최대 두 번 자동으로 다시 확인**합니다. 스위치를 눌렀는데 응답이 늦으면 다시 누르지 않고 현재 상태를 읽어 확인합니다. 자동 재시도에 마우스를 사용하지 않습니다.
 
 <a id="language"></a>
 
-## 0.7.7에서 달라진 점 · Language
+## 언어 선택 · Language
 
 **한국어와 English** 중 원하는 언어를 선택할 수 있습니다. 기존 사용자는 한국어로 시작합니다. 변경한 언어는 즉시 적용되며 다음 실행에도 유지됩니다. 앱 선택, 순서, 배지 스타일은 그대로 유지됩니다.
 
@@ -60,8 +64,8 @@ Apple Development 인증서로 서명한 미공증 배포판입니다. 다운로
 설치 파일과 대응하는 체크섬 파일을 같은 폴더에 둡니다. 터미널에서 해당 폴더를 연 뒤 다운로드한 형식의 명령을 실행합니다. 일치하면 파일 이름 옆에 **OK**가 표시됩니다.
 
 ```bash
-shasum -a 256 -c Basket-0.7.7-macOS-universal.dmg.sha256
-shasum -a 256 -c Basket-0.7.7-macOS-universal.zip.sha256
+shasum -a 256 -c Basket-0.7.8-macOS-universal.dmg.sha256
+shasum -a 256 -c Basket-0.7.8-macOS-universal.zip.sha256
 ```
 
 ## 처음 설정하기
@@ -92,7 +96,7 @@ macOS 26 이하에서는 기본 10초 후 다시 접힙니다. **Basket 설정 �
 
 | 증상 | 확인할 곳 |
 | --- | --- |
-| **숨김·배지 교체·복원 확인 필요** | Basket에 표시된 앱을 확인하고 **다시 확인**을 누릅니다. 경고가 남으면 **시스템 메뉴 막대 설정 열기**에서 해당 앱의 스위치를 확인합니다. |
+| **숨김·배지 교체·복원 확인 필요** | 자동 재시도 후에도 남은 앱은 **다시 확인**으로 재검사합니다. 경고가 남으면 **시스템 메뉴 막대 설정 열기**에서 해당 앱의 스위치를 확인합니다. |
 | **권한을 켰는데 Basket에서 필요하다고 표시됨** | 응용 프로그램 폴더의 Basket을 실행했는지 확인합니다. 계속되면 macOS 손쉬운 사용 목록에서 Basket을 제거한 뒤 같은 설치본을 다시 추가합니다. |
 | **앱 카드나 원래 메뉴가 보이지 않음** | 해당 앱을 실행하고 Basket의 새로고침을 누릅니다. 카드가 보인다면 우클릭에서 원래 메뉴를 확인합니다. 앱이 해당 메뉴 막대 항목과 열기 동작을 제공해야 합니다. |
 | **Spotlight 카드로 검색창이 열리지 않음** | 시스템 설정에서 Spotlight 검색 단축키가 **⌘Space**로 활성화돼 있는지 확인합니다. |
@@ -101,8 +105,8 @@ macOS 26 이하에서는 기본 10초 후 다시 접힙니다. **Basket 설정 �
 | **macOS 26에서 새 아이콘이 사라진 뒤에도 계속 펼쳐짐** | 0.7.2에서 확인된 증상입니다. **계속 펼쳐 두기**로 원래 아이콘을 사용하고, 메뉴 막대가 안정된 뒤 접기 동작을 다시 시도합니다. |
 | **노치 주변이나 다른 화면에서 보이는 아이콘이 다름** | macOS 26 이하에서는 **Basket 설정 → 메뉴 막대**의 노치 보조줄 옵션을 확인합니다. macOS 27에서는 개별 메뉴 막대 창을 읽을 수 있는 범위가 줄어 보조줄과 원본 이미지 표시에 제한이 있습니다. |
 
-## 0.7.7 검증 범위
+## 0.7.8 검증 범위
 
-자동 검사 388개가 통과했습니다. 별도 테스트 환경에서 한국어와 영어를 전환해 설정 창과 앱 모음의 표시를 확인했습니다. 앱을 다시 실행해도 언어 선택이 유지되는지 별도 프로세스에서 검사했습니다.
+자동 검사 405개가 통과했습니다. macOS 27.2.1에서 선택한 앱 11개가 숨겨지는지 확인했습니다. 카카오톡 스위치가 늦게 나타나는 조건을 만들어, 먼저 확인된 두 앱을 건드리지 않고 카카오톡만 다시 확인해 숨기고 복원하는 동작도 검증했습니다.
 
-DMG와 ZIP에 들어 있는 앱의 실행 파일과 버전이 일치하며 코드 서명과 SHA-256 체크섬을 확인했습니다. Intel Mac과 macOS 26 이하에서는 이 버전을 직접 실행해 검증하지 않았습니다. [릴리스 노트](https://github.com/jiwoo-0929/Basket/releases/tag/basket-v0.7.7)
+DMG와 ZIP에 들어 있는 앱의 실행 파일과 버전이 일치하며 코드 서명과 SHA-256 체크섬을 확인했습니다. Intel Mac과 macOS 26 이하에서는 이 버전을 직접 실행해 검증하지 않았습니다. [릴리스 노트](https://github.com/jiwoo-0929/Basket/releases/tag/basket-v0.7.8)
